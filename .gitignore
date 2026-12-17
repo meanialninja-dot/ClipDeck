@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ClipDeck runtime data & local media
+config.json
+library.db
+library.db-wal
+library.db-shm
+runtime_port.json
+last_ffmpeg.log
+buffer/
+cache/
+clips/
+app_window_profile/
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.ts
+*.gif
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+.vscode/
+.idea/
